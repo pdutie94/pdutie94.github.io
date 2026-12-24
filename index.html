@@ -2,9 +2,10 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
+<script src="lang.js"></script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Kinda Games Lab</title>
-<meta name="description" content="Small mobile games by Kinda Games Lab.">
+<meta name="description" content="Small mobile games by Kinda Games Lab." data-vi="Những game nhỏ trên điện thoại của Kinda Games Lab." data-en="Small mobile games by Kinda Games Lab.">
 <meta name="theme-color" content="#f3ede2">
 <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
 <style>
@@ -24,6 +25,7 @@
   .stores a:focus-visible { outline: 3px solid #ff5a4d; outline-offset: 2px; }
   .stores svg { width: 18px; height: 18px; fill: currentColor; }
   .soon { display: inline-block; margin-top: 8px; padding: 5px 12px; border-radius: 99px; background: #ff5a4d; color: #15151a; font-size: 13px; font-weight: 700; }
+  html:not([data-ui]) [data-l="vi"] { display: none; }
 </style>
 </head>
 <body>
@@ -39,7 +41,7 @@
       <div>
         <h2>99% DONE!</h2>
         <div class="stores">
-          <a href="https://play.google.com/store/apps/details?id=com.pdutie94.done99" aria-label="99% DONE! on Google Play"><svg aria-hidden="true"><use href="#play"/></svg>Google Play</a>
+          <a href="https://play.google.com/store/apps/details?id=com.pdutie94.done99" aria-label="99% DONE! on Google Play" data-vi="99% DONE! trên Google Play" data-en="99% DONE! on Google Play"><svg aria-hidden="true"><use href="#play"/></svg>Google Play</a>
         </div>
       </div>
     </li>
@@ -49,7 +51,7 @@
         <h2>Bye, Human!</h2>
         <p class="sub" lang="vi">Boss Đi Bụi</p>
         <div class="stores">
-          <a href="https://apps.apple.com/app/id6848645405" aria-label="Bye, Human! on the App Store"><svg aria-hidden="true"><use href="#apple"/></svg>App Store</a>
+          <a href="https://apps.apple.com/app/id6848645405" aria-label="Bye, Human! on the App Store" data-vi="Boss Đi Bụi trên App Store" data-en="Bye, Human! on the App Store"><svg aria-hidden="true"><use href="#apple"/></svg>App Store</a>
         </div>
       </div>
     </li>
@@ -57,14 +59,14 @@
       <img class="icon" src="img/hop-hop-mochi.webp" width="84" height="84" alt="">
       <div>
         <h2>Hop Hop Mochi</h2>
-        <span class="soon">Coming soon</span>
+        <span class="soon"><span data-l="vi" lang="vi">Sắp ra mắt</span><span data-l="en" lang="en">Coming soon</span></span>
       </div>
     </li>
     <li>
       <img class="icon" src="img/lan-tuyet.webp" width="84" height="84" alt="">
       <div>
         <h2 lang="vi">Lăn Tuyết</h2>
-        <span class="soon">Coming soon</span>
+        <span class="soon"><span data-l="vi" lang="vi">Sắp ra mắt</span><span data-l="en" lang="en">Coming soon</span></span>
       </div>
     </li>
   </ul>
